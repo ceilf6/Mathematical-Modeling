@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+
+# Large/binary artifacts (GitHub blocks >100MB without LFS)
+*.exe
+
+
